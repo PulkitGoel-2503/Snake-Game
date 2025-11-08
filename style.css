@@ -1,0 +1,49 @@
+body {
+    background-color: #000;
+    color: #00ff00;
+    font-family: "Courier New", monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+canvas {
+    border: 2px solid #00ff00;
+    background-color: #000;
+    margin: 10px 0;
+    box-shadow: 0 0 25px #00ff00;
+}
+
+button {
+    background-color: #00ff00;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+
+}
+
+button:hover {
+    background-color: #00cc00;
+}
+
+#gameOver {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#score {
+    font-size: 1.2rem;
+    margin-top: 5px;
+    text-shadow: 0 0 10px #00ff00;
+}
